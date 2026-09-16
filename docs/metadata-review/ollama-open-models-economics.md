@@ -74,7 +74,7 @@ Ollama, Jeffrey Morgan, open models, 開放模型, AI 經濟學, 人工智慧, A
 - Candidate A／authority：`ollama-open-models-economics-long-01_authority-imagegen-v4-1280x720.png`；SHA-256：`8524e97ef4a97ddcbc86b38209a1ca07eca850f64b6090f3e9930840a8b8b63e`
 - Candidate B／evidence claim：`ollama-open-models-economics-long-01_evidence-claim-imagegen-v3-1280x720.png`；SHA-256：`1389e39928f97ed48833e62cd550593bf85cda881f87ebc61cbaf88b7e2152e6`
 - Candidate C／concept map：`ollama-open-models-economics-long-01_concept-map-imagegen-v5-1280x720.png`；SHA-256：`15cdcad5c37d3851ef2871321dcd495dc7ea891a83abea041ab8c5a2e8ca306b`
-- 暫定 selected：Candidate B；最終選擇等待 Thumbnail HITL
+- Selected：Candidate B；使用者已選定「原來的」B evidence claim v3
 - Thumbnail HITL：http://mac-mini:3082/review/ollama-long-a-thumbnail-hitl-20260916-v3/
 
 ## S4｜ollama-story-wrong-idea-to-pivot
