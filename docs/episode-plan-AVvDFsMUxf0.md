@@ -1,5 +1,7 @@
 # Episode plan 草稿 — HITL 前
 
+> Duplicate, not the canon. The episode cabinet is `paul-video-flows/docs/episodes/youtube_AVvDFsMUxf0/`, and as of 2026-10-05 it has no `episode-plan.md` — only candidate and research files. Do not edit this copy. Marked 2026-10-05; not deleted.
+
 來源：https://www.youtube.com/watch?v=AVvDFsMUxf0  
 `youtube_AVvDFsMUxf0_summary_zh_tw` · 1:45:08 · Perfology Clips  
 講者：Andrew Ng、Laurence Moroney  

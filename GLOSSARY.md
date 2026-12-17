@@ -2,6 +2,8 @@
 
 FrameCue Subtitle Workspace 是字幕內容、配音實現與人工核准的共同工作語境。它區分來源內容、工作中的 revision、agent 候選結果與正式核准結果。
 
+FrameCue 家族只做審閱。配音的 Cue/Block 走本 Workspace `:3091`。摘要分層字幕走 FrameCue WM（Astra）`http://mac-mini:3085/?folder=<folder>`，不進本 Workspace。摘要文字正本在 `paul-video-flows/docs/episodes/`；本 repo 裡的 episode plan 是副本。
+
 ## Language
 
 **Workspace**:
